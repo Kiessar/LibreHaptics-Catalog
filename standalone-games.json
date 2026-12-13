@@ -294,7 +294,7 @@
       "schemaVersion": 3,
       "id": "standalone-Doom3Quest",
       "name": "Doom3Quest (Doom 3 VR)",
-      "version": "1.4.8.2",
+      "version": "1.4.8.3",
       "author": "LibreHaptics / Team Beef",
       "description": "Doom 3 VR with full-body haptics for the base game and Resurrection of Evil. Feel weapon recoil, directional damage, explosions, Mars low-oxygen tension, PDA cues, and low-health heartbeat.",
       "protocols": [
@@ -321,12 +321,12 @@
             "steps": [
               {
                 "kind": "apk",
-                "fileName": "Doom3Quest-1.4.8.2-arm64.apk",
+                "fileName": "Doom3Quest-1.4.8.3-arm64.apk",
                 "assetPattern": "Doom3Quest-*-arm64.apk",
-                "downloadUrl": "https://github.com/LibreHaptics/standalone-Doom3Quest/releases/download/v1.4.8.2/Doom3Quest-1.4.8.2-arm64.apk",
-                "sha256": "d95100db1cade7831f95e30cff13d94b7c517cc740d4f2a8451db4cf410b9e52",
+                "downloadUrl": "https://github.com/LibreHaptics/standalone-Doom3Quest/releases/download/v1.4.8.3/Doom3Quest-1.4.8.3-arm64.apk",
+                "sha256": "5244ce9513be506e094f07e1330e9a434a8134fac59ef465de4fb4155b7fd6d3",
                 "requiresUninstallOnSignatureMismatch": true,
-                "version": "1.4.8.2"
+                "version": "1.4.8.3"
               }
             ]
           },
