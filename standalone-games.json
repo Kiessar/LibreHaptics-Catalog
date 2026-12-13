@@ -5,7 +5,7 @@
       "schemaVersion": 3,
       "id": "mod-BladeAndSorcery",
       "name": "Blade & Sorcery (Nomad / PCVR)",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "LibreHaptics",
       "description": "Full-body haptics for Blade & Sorcery (Nomad & PCVR). Feel directional hits and stabs, blade clashes, parries, bow draw, spells and telekinesis, holstering, low-health heartbeat, Focus, and swimming — with in-game Mod Options.",
       "protocols": [
@@ -73,13 +73,13 @@
             "steps": [
               {
                 "kind": "mod_zip",
-                "fileName": "LibreHaptics-BladeAndSorcery-1.1.0.zip",
+                "fileName": "LibreHaptics-BladeAndSorcery-1.1.1.zip",
                 "assetPattern": "LibreHaptics-BladeAndSorcery-*.zip",
                 "targetPath": "BladeAndSorcery_Data/StreamingAssets/Mods",
                 "writeVersionMarker": true,
-                "downloadUrl": "https://github.com/LibreHaptics/mod-BladeAndSorcery/releases/download/v1.1.0/LibreHaptics-BladeAndSorcery-1.1.0.zip",
-                "sha256": "2aa5ca5772afd54324922a568bda4e17d5b641e50d257e4b086a99048935eff2",
-                "version": "1.1.0"
+                "downloadUrl": "https://github.com/LibreHaptics/mod-BladeAndSorcery/releases/download/v1.1.1/LibreHaptics-BladeAndSorcery-1.1.1.zip",
+                "sha256": "2d875b2394c1a5d46c6e8f6e7fa17d7ca4a5da63186a7839f4d9c74d1ae338b3",
+                "version": "1.1.1"
               }
             ]
           },
@@ -98,7 +98,7 @@
       "schemaVersion": 3,
       "id": "mod-Minecraft",
       "name": "Minecraft (QuestCraft / Vivecraft / Fabric)",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "LibreHaptics",
       "description": "Full-body haptics for Minecraft 1.20.1–1.21.11 on QuestCraft, PCVR Vivecraft, and desktop Fabric. Feel directional damage, combat and shield blocks, bow draw, climbing, rowing, explosions, weather, and low-health heartbeat.",
       "protocols": [
@@ -157,14 +157,14 @@
             "steps": [
               {
                 "kind": "mod_file",
-                "fileName": "librehaptics-minecraft-1.1.1+mc1.21.4.jar",
+                "fileName": "librehaptics-minecraft-1.1.2+mc1.21.4.jar",
                 "assetPattern": "librehaptics-minecraft-*+mc1.21.4.jar",
                 "targetPath": "mods",
                 "replacePrefix": "librehaptics-minecraft-",
                 "writeVersionMarker": true,
-                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.1/librehaptics-minecraft-1.1.1%2Bmc1.21.4.jar",
-                "sha256": "182eb117cc7a7d04534fbef9736eada50c18fef7bd5a039a7b58c071917072c6",
-                "version": "1.1.1"
+                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.2/librehaptics-minecraft-1.1.2%2Bmc1.21.4.jar",
+                "sha256": "c3b3b6884c52137dcff81b13798d485e905d07c571aefa5051324cd3f7d64bfe",
+                "version": "1.1.2"
               }
             ]
           },
@@ -206,14 +206,14 @@
             "steps": [
               {
                 "kind": "mod_file",
-                "fileName": "librehaptics-minecraft-1.1.1+mc1.21.4.jar",
+                "fileName": "librehaptics-minecraft-1.1.2+mc1.21.4.jar",
                 "assetPattern": "librehaptics-minecraft-*+mc1.21.4.jar",
                 "targetPath": "mods",
                 "replacePrefix": "librehaptics-minecraft-",
                 "writeVersionMarker": true,
-                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.1/librehaptics-minecraft-1.1.1%2Bmc1.21.4.jar",
-                "sha256": "182eb117cc7a7d04534fbef9736eada50c18fef7bd5a039a7b58c071917072c6",
-                "version": "1.1.1"
+                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.2/librehaptics-minecraft-1.1.2%2Bmc1.21.4.jar",
+                "sha256": "c3b3b6884c52137dcff81b13798d485e905d07c571aefa5051324cd3f7d64bfe",
+                "version": "1.1.2"
               }
             ]
           },
@@ -239,7 +239,7 @@
       "schemaVersion": 3,
       "id": "standalone-CSVR",
       "name": "CSVR (Counter-Strike 1.6 VR)",
-      "version": "1.0.7.1",
+      "version": "1.0.7.2",
       "author": "LibreHaptics / Team Beef",
       "description": "Counter-Strike 1.6 VR with full-body haptics, playable offline with bots and online. Feel directional hits, armor breaks, headshots, flashbangs, recoil across the full arsenal, explosions, C4 planting/defusing, and low-health heartbeat.",
       "protocols": [
@@ -266,12 +266,12 @@
             "steps": [
               {
                 "kind": "apk",
-                "fileName": "CSVR-1.0.7.1-arm64.apk",
+                "fileName": "CSVR-1.0.7.2-arm64.apk",
                 "assetPattern": "CSVR-*-arm64.apk",
-                "downloadUrl": "https://github.com/LibreHaptics/standalone-CSVR/releases/download/v1.0.7.1/CSVR-1.0.7.1-arm64.apk",
-                "sha256": "1735c3eb8af2d35d53ca084a4facfe12cd790bb62c7086cd35f0284772f9f6cc",
+                "downloadUrl": "https://github.com/LibreHaptics/standalone-CSVR/releases/download/v1.0.7.2/CSVR-1.0.7.2-arm64.apk",
+                "sha256": "16c37e608fc5b468ec81d2b69b66f932ac95bef322b2389458952a4c9c208317",
                 "requiresUninstallOnSignatureMismatch": true,
-                "version": "1.0.7.1"
+                "version": "1.0.7.2"
               }
             ]
           },
@@ -343,9 +343,60 @@
     },
     {
       "schemaVersion": 3,
+      "id": "standalone-GT2VR",
+      "name": "Gran Turismo 2 VR (GT2 VR)",
+      "version": "1.1.1.1",
+      "author": "LibreHaptics / GT2 PC & VR contributors",
+      "description": "Gran Turismo 2 VR for Meta Quest 3 and 3S with native sim-racing haptics. Feel engine RPM rumble, rev limiter cuts, gear shifts, turbo blow-off, 4-sided car impacts, directional wall collisions and scrapes, left/right kerbs, gravel/grass/sand surfaces, jump landings, heavy braking, tyre skid, acceleration G-force, and race signals.",
+      "protocols": [
+        "LH Native"
+      ],
+      "categories": [
+        "standalone"
+      ],
+      "targets": {
+        "standalone": {
+          "androidPackageName": "io.github.gt2pc.quest",
+          "launchAfterInstall": true,
+          "detection": {
+            "matchMode": "all",
+            "versionSource": "auto",
+            "rules": [
+              {
+                "type": "apk",
+                "packageName": "io.github.gt2pc.quest"
+              }
+            ]
+          },
+          "install": {
+            "steps": [
+              {
+                "kind": "apk",
+                "fileName": "GT2VR-1.1.1.1-arm64.apk",
+                "assetPattern": "GT2VR-*-arm64.apk",
+                "downloadUrl": "https://github.com/LibreHaptics/standalone-GT2VR/releases/download/v1.1.1.1/GT2VR-1.1.1.1-arm64.apk",
+                "sha256": "0076d9a0e8ab72ede1233a25a44e80eff6e6123855c0d5001bacd45b32250d8f",
+                "requiresUninstallOnSignatureMismatch": true,
+                "version": "1.1.1.1"
+              }
+            ]
+          },
+          "uninstall": {
+            "uninstallApk": true,
+            "removeLocalPack": true,
+            "deleteTrackedFiles": true,
+            "preservePaths": [
+              "/sdcard/Android/data/io.github.gt2pc.quest/files"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 3,
       "id": "standalone-JKXR",
       "name": "JKXR (Jedi Outcast & Jedi Academy VR)",
-      "version": "1.2.0.1",
+      "version": "1.2.0.2",
       "author": "LibreHaptics / Team Beef",
       "description": "Jedi Outcast & Jedi Academy VR with full-body haptics. Feel lightsaber clashes and blaster deflections, Force powers, Star Wars weapon recoil, directional hits, shield breaks, explosions, and low-health heartbeat.",
       "protocols": [
@@ -372,12 +423,12 @@
             "steps": [
               {
                 "kind": "apk",
-                "fileName": "JKXR-1.2.0.1-arm64.apk",
+                "fileName": "JKXR-1.2.0.2-arm64.apk",
                 "assetPattern": "JKXR-*-arm64.apk",
-                "downloadUrl": "https://github.com/LibreHaptics/standalone-JKXR/releases/download/v1.2.0.1/JKXR-1.2.0.1-arm64.apk",
-                "sha256": "e5228aef113db4afbc6f6de713690344664d51760aad4ea9803016449079cf92",
+                "downloadUrl": "https://github.com/LibreHaptics/standalone-JKXR/releases/download/1.2.0.2/JKXR-1.2.0.2-arm64.apk",
+                "sha256": "7e07e095c60775b161383db373a13870614848d6941a88e6684aef66e9102984",
                 "requiresUninstallOnSignatureMismatch": true,
-                "version": "1.2.0.1"
+                "version": "1.2.0.2"
               }
             ]
           },
@@ -396,7 +447,7 @@
       "schemaVersion": 3,
       "id": "standalone-Lambda1VR",
       "name": "Lambda1VR (Half-Life VR)",
-      "version": "1.7.4.2",
+      "version": "1.7.4.3",
       "author": "LibreHaptics / Team Beef",
       "description": "Half-Life VR with full-body haptics. Feel weapon recoil, directional damage, explosions, HEV suit feedback, and low-health heartbeat.",
       "protocols": [
@@ -423,12 +474,12 @@
             "steps": [
               {
                 "kind": "apk",
-                "fileName": "Lambda1VR-1.7.4.2-arm64.apk",
+                "fileName": "Lambda1VR-1.7.4.3-arm64.apk",
                 "assetPattern": "Lambda1VR-*-arm64.apk",
-                "downloadUrl": "https://github.com/LibreHaptics/standalone-Lambda1VR/releases/download/v1.7.4.2/Lambda1VR-1.7.4.2-arm64.apk",
-                "sha256": "75f4d891cc4d90024ca6f52997baa27370d64f61e84e9d0f256d1f176ac9e970",
+                "downloadUrl": "https://github.com/LibreHaptics/standalone-Lambda1VR/releases/download/v1.7.4.3/Lambda1VR-1.7.4.3-arm64.apk",
+                "sha256": "4a12efd334b7d94237c5d88c7f2cbc2b8ec5f04102b2ec87317acac514ba03af",
                 "requiresUninstallOnSignatureMismatch": true,
-                "version": "1.7.4.2"
+                "version": "1.7.4.3"
               }
             ]
           },
@@ -447,7 +498,7 @@
       "schemaVersion": 3,
       "id": "standalone-PreyVR",
       "name": "PreyVR (Prey 2006 VR)",
-      "version": "1.2.4.1",
+      "version": "1.2.4.2",
       "author": "LibreHaptics / Team Beef",
       "description": "Prey (2006) VR with full-body haptics. Feel directional damage even during wall-walks and gravity flips, full weapon recoil including all Leech Gun modes, Spirit Walk, portals, shuttle combat, and low-health heartbeat.",
       "protocols": [
@@ -474,12 +525,12 @@
             "steps": [
               {
                 "kind": "apk",
-                "fileName": "PreyVR-1.2.4.1-arm64.apk",
+                "fileName": "PreyVR-1.2.4.2-arm64.apk",
                 "assetPattern": "PreyVR-*-arm64.apk",
-                "downloadUrl": "https://github.com/LibreHaptics/standalone-PreyVR/releases/download/v1.2.4.1/PreyVR-1.2.4.1-arm64.apk",
-                "sha256": "886fc721e191902e9f3542031098b4ad87eca143d21e4a818475b0d06b5c43b3",
+                "downloadUrl": "https://github.com/LibreHaptics/standalone-PreyVR/releases/download/v1.2.4.2/PreyVR-1.2.4.2-arm64.apk",
+                "sha256": "567f6a8c8f3d8bdf4fe1a81ecda25e3c84e720d54355fb1c14fd7245fcd92985",
                 "requiresUninstallOnSignatureMismatch": true,
-                "version": "1.2.4.1"
+                "version": "1.2.4.2"
               }
             ]
           },

@@ -5,7 +5,7 @@
       "schemaVersion": 3,
       "id": "mod-BladeAndSorcery",
       "name": "Blade & Sorcery (Nomad / PCVR)",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "LibreHaptics",
       "description": "Full-body haptics for Blade & Sorcery (Nomad & PCVR). Feel directional hits and stabs, blade clashes, parries, bow draw, spells and telekinesis, holstering, low-health heartbeat, Focus, and swimming — with in-game Mod Options.",
       "protocols": [
@@ -73,13 +73,13 @@
             "steps": [
               {
                 "kind": "mod_zip",
-                "fileName": "LibreHaptics-BladeAndSorcery-1.1.0.zip",
+                "fileName": "LibreHaptics-BladeAndSorcery-1.1.1.zip",
                 "assetPattern": "LibreHaptics-BladeAndSorcery-*.zip",
                 "targetPath": "BladeAndSorcery_Data/StreamingAssets/Mods",
                 "writeVersionMarker": true,
-                "downloadUrl": "https://github.com/LibreHaptics/mod-BladeAndSorcery/releases/download/v1.1.0/LibreHaptics-BladeAndSorcery-1.1.0.zip",
-                "sha256": "2aa5ca5772afd54324922a568bda4e17d5b641e50d257e4b086a99048935eff2",
-                "version": "1.1.0"
+                "downloadUrl": "https://github.com/LibreHaptics/mod-BladeAndSorcery/releases/download/v1.1.1/LibreHaptics-BladeAndSorcery-1.1.1.zip",
+                "sha256": "2d875b2394c1a5d46c6e8f6e7fa17d7ca4a5da63186a7839f4d9c74d1ae338b3",
+                "version": "1.1.1"
               }
             ]
           },
@@ -98,7 +98,7 @@
       "schemaVersion": 3,
       "id": "mod-Minecraft",
       "name": "Minecraft (QuestCraft / Vivecraft / Fabric)",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "LibreHaptics",
       "description": "Full-body haptics for Minecraft 1.20.1–1.21.11 on QuestCraft, PCVR Vivecraft, and desktop Fabric. Feel directional damage, combat and shield blocks, bow draw, climbing, rowing, explosions, weather, and low-health heartbeat.",
       "protocols": [
@@ -157,14 +157,14 @@
             "steps": [
               {
                 "kind": "mod_file",
-                "fileName": "librehaptics-minecraft-1.1.1+mc1.21.4.jar",
+                "fileName": "librehaptics-minecraft-1.1.2+mc1.21.4.jar",
                 "assetPattern": "librehaptics-minecraft-*+mc1.21.4.jar",
                 "targetPath": "mods",
                 "replacePrefix": "librehaptics-minecraft-",
                 "writeVersionMarker": true,
-                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.1/librehaptics-minecraft-1.1.1%2Bmc1.21.4.jar",
-                "sha256": "182eb117cc7a7d04534fbef9736eada50c18fef7bd5a039a7b58c071917072c6",
-                "version": "1.1.1"
+                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.2/librehaptics-minecraft-1.1.2%2Bmc1.21.4.jar",
+                "sha256": "c3b3b6884c52137dcff81b13798d485e905d07c571aefa5051324cd3f7d64bfe",
+                "version": "1.1.2"
               }
             ]
           },
@@ -206,14 +206,14 @@
             "steps": [
               {
                 "kind": "mod_file",
-                "fileName": "librehaptics-minecraft-1.1.1+mc1.21.4.jar",
+                "fileName": "librehaptics-minecraft-1.1.2+mc1.21.4.jar",
                 "assetPattern": "librehaptics-minecraft-*+mc1.21.4.jar",
                 "targetPath": "mods",
                 "replacePrefix": "librehaptics-minecraft-",
                 "writeVersionMarker": true,
-                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.1/librehaptics-minecraft-1.1.1%2Bmc1.21.4.jar",
-                "sha256": "182eb117cc7a7d04534fbef9736eada50c18fef7bd5a039a7b58c071917072c6",
-                "version": "1.1.1"
+                "downloadUrl": "https://github.com/LibreHaptics/mod-Minecraft/releases/download/v1.1.2/librehaptics-minecraft-1.1.2%2Bmc1.21.4.jar",
+                "sha256": "c3b3b6884c52137dcff81b13798d485e905d07c571aefa5051324cd3f7d64bfe",
+                "version": "1.1.2"
               }
             ]
           },
@@ -239,7 +239,7 @@
       "schemaVersion": 3,
       "id": "pc-CS2",
       "name": "Counter-Strike 2",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "LibreHaptics",
       "description": "Haptic feedback for Counter-Strike 2 on Linux and Windows using official Valve Game State Integration (VAC-safe). Feel weapon recoil, armor, helmet, and body hits, flashbangs, fire, smoke, reloads, C4 events, kills, and low-health heartbeat.",
       "protocols": [
@@ -278,9 +278,9 @@
                 "assetPattern": "gamestate_integration_librehaptics.cfg",
                 "targetPath": "game/csgo/cfg",
                 "writeVersionMarker": true,
-                "downloadUrl": "https://github.com/LibreHaptics/pc-CS2/releases/download/v1.0.0/gamestate_integration_librehaptics.cfg",
+                "downloadUrl": "https://github.com/LibreHaptics/pc-CS2/releases/download/v1.0.1/gamestate_integration_librehaptics.cfg",
                 "sha256": "e82fb76c9e65100a123dda0b79835d6eb57ad5bcf84e8b3631b28fb8cdea7267",
-                "version": "1.0.0"
+                "version": "1.0.1"
               }
             ]
           },
