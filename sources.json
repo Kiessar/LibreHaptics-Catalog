@@ -27,6 +27,11 @@
       "manifestPath": "librehaptics-mod.json"
     },
     {
+      "repo": "LibreHaptics/standalone-GT2VR",
+      "branch": "librehaptics",
+      "manifestPath": "librehaptics-mod.json"
+    },
+    {
       "repo": "LibreHaptics/mod-BladeAndSorcery",
       "branch": "main",
       "manifestPath": "librehaptics-mod.json"
