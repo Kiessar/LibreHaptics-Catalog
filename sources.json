@@ -47,7 +47,7 @@
       "manifestPath": "librehaptics-mod.json"
     },
     {
-      "repo": "Kiessar/mod-Wanderburg",
+      "repo": "Kiessar/librehaptics-mod-Wanderburg",
       "branch": "main",
       "manifestPath": "librehaptics-mod.json"
     }
